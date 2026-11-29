@@ -1,5 +1,23 @@
-last_updated: '2026-11-28T17:24:24'
+last_updated: '2026-11-29T17:28:29'
 films:
+- title: The Altruists
+  year: '2026'
+  rating_numeric: 4.0
+  rating_stars: ★★★★
+  watched_date: '2026-11-29'
+  rewatch: false
+  poster: https://a.ltrbxd.com/resized/film-poster/1/6/7/9/4/3/8/1679438-the-altruists-0-600-0-900-crop.jpg?v=29c13f0acd
+  review: It's snitches all the way to the top
+  link: https://letterboxd.com/yash_sri19/film/the-altruists/
+- title: 'Drishyam: The Conclusion'
+  year: '2026'
+  rating_numeric: 2.0
+  rating_stars: ★★
+  watched_date: '2026-11-29'
+  rewatch: false
+  poster: https://a.ltrbxd.com/resized/film-poster/1/1/5/3/1/9/3/1153193-drishyam-the-conclusion-0-600-0-900-crop.jpg?v=29c33ec8a8
+  review: Watched on Sunday November 29, 2026.
+  link: https://letterboxd.com/yash_sri19/film/drishyam-the-conclusion/
 - title: You Get Me
   year: '2017'
   rating_numeric: 1.0
