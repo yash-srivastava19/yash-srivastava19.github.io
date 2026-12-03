@@ -5,7 +5,7 @@ permalink: /diary/
 
 ## Diary
 
-**Note:** I love writing about life and the lessons it has given me. It helps me clear my mind, and sometimes give me avenues on how to deal with tough life situations. Some are written in moments of sadness, some in happiness, and some in yearning.
+**Note:** I love writing about life and the lessons it has given me. It helps me clear my mind, and sometimes gives me avenues on how to deal with tough life situations. Some are written in moments of sadness, some in happiness, and some in yearning.
 
 1.  [Sonder](/diary/sonder)  
 2.  [Destiny or Luck?](/diary/destiny_luck)  
@@ -20,6 +20,6 @@ permalink: /diary/
 11.  [Past Lives](/diary/past_lives)
 12.  [Childhood Conversations](/diary/childhood_conversations)
 13. [The Life in Review Interview](/diary/life_interview)
-14. [Letter to Myself on my 21 Birthday](/diary/birthday_21)
+14. [Letter to Myself on my 21st Birthday](/diary/birthday_21)
 15. [Will AI Ever Shade Their Child When They Are Sleeping?](/diary/ai_shade)
 16. [Love](/diary/love)

@@ -1,2 +1,29 @@
 <link rel="stylesheet" href="{{ "/assets/css/type.css" | relative_url }}?v={{ site.time | date: "%s" }}">
 <link rel="stylesheet" href="{{ "/assets/css/theme.css" | relative_url }}?v={{ site.time | date: "%s" }}">
+{%- comment -%}
+  Home page only: tells search engines who the site is about, so a search for
+  the name can show the role, links and topics. Edit the facts here when they change.
+{%- endcomment -%}
+{% if page.person_schema %}
+<link rel="stylesheet" href="{{ "/assets/css/home.css" | relative_url }}?v={{ site.time | date: "%s" }}">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Yashovardhan Srivastava",
+  "alternateName": "Yash Srivastava",
+  "url": "{{ site.url }}",
+  "image": "{{ "/assets/img/social-card.png" | absolute_url }}",
+  "jobTitle": "Product Engineer",
+  "worksFor": { "@type": "Organization", "name": "Glomopay" },
+  "homeLocation": { "@type": "Place", "name": "Bengaluru, India" },
+  "alumniOf": { "@type": "CollegeOrUniversity", "name": "National Institute of Technology, Warangal" },
+  "knowsAbout": ["LLM program search", "Evolutionary algorithms", "Mechanistic interpretability", "LLM evaluation", "PyTorch", "JAX", "Developer tools"],
+  "sameAs": [
+    "https://github.com/yash-srivastava19",
+    "https://twitter.com/Yaaaaaashhh",
+    "https://www.linkedin.com/in/yash-sri19"
+  ]
+}
+</script>
+{% endif %}

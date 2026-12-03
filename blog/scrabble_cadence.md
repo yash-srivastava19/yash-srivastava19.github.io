@@ -1,3 +1,7 @@
+---
+title: "Towards Mastering Scrabble with Search and an Exact Endgame"
+description: "Building a Scrabble player from search and an exact endgame solver, and measuring where it wins and where it doesn't."
+---
 # Towards Mastering Scrabble with Search and an Exact Endgame
 
 In 2015, Nigel Richards won the French-language World Scrabble Championship. He [doesn't speak French](https://www.cnn.com/2015/07/22/world/french-scrabble-champion-nigel-richards). He spent about nine weeks with the French word list and then won the title.
