@@ -53,12 +53,14 @@
   margin: 0;
 }
 
-.home .snake .snake-dark,
-html[data-mode="dark"] .home .snake .snake-light {
+/* Same id weight as the img rule above, or that rule's display wins and
+   both pictures show. */
+#content-container .home .snake .snake-dark,
+html[data-mode="dark"] #content-container .home .snake .snake-light {
   display: none;
 }
 
-html[data-mode="dark"] .home .snake .snake-dark {
+html[data-mode="dark"] #content-container .home .snake .snake-dark {
   display: block;
 }
 
