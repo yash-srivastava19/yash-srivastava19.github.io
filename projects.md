@@ -23,14 +23,19 @@ The three I'd point you to first are on the [home page](/): Cadence, Arrakis and
 
 ## Developer tools and experiments
 
+- [**arc**](https://github.com/yash-srivastava19/arc-stack) : Stacked pull requests on GitHub from one local CLI, with a TUI dashboard and AI built in. 21 releases, 2,600+ PyPI downloads in the last six months.
+- [**claude-voice**](https://github.com/yash-srivastava19/claude-voice) : Talk to Claude Code out loud. Local speech in and out, one install script.
+- [**rackoon**](https://github.com/yash-srivastava19/rackoon) : One crossword board game position a day: find the best play in three tries.
+- [**git-doctor**](https://github.com/yash-srivastava19/git-doctor) : A CLI that diagnoses common Git repository problems and suggests fixes.
+- [**blitz-cli**](https://github.com/yash-srivastava19/blitz-cli) : A minimal TypeScript CLI for building fast developer tools.
+- [**letterboxd-widget**](https://github.com/yash-srivastava19/letterboxd-widget) : A drop-in Letterboxd film diary widget for PHP, static HTML and Jekyll, with no API key. It runs the [films](/films/) page on this site.
+- [**aasm-core**](https://github.com/yash-srivastava19/aasm-core) : An AASM extension for business-critical state machines in Ruby: correct after_commit, an audit trail, bypass prevention and guard ordering.
 - [**PySlides**](https://github.com/yash-srivastava19/py_slides): PySlides is terminal based application that converts markdown into slides that can be presented from the terminal.
-- [**Devsidian**](https://github.com/yash-srivastava19/devsidian-a2c05a04) : Personal developer journal for logging your development journey, built with Lovable for personal use.
 - [**Snappyr**](https://github.com/yash-srivastava19/snappyr) : Setup Python Projects Blazingly Fast, and work on things that matter. No External Dependencies. 
 - [**Dynamo**](https://github.com/yash-srivastava19/Dynamo) : Dynamo is a Python/Rust implementation of a load balancer and autoscaler for MySQL web tier. 
 - [**Safe SQL**](https://github.com/yash-srivastava19/safe_sql) : Safe SQL provides sanity checks for common DB pitfalls(so you don't delete prod DB), available as a python package(CLI included). 100+ PyPI downloads.
 - [**Stock Tank**](https://github.com/yash-srivastava19/stock-tank) : End to End ML pipeline to predict stock prices(upto 30 days). Automate retraining, evals and more(Github Actions). Streamlit Web App available as well.  
 - [**Gym Tunes**](https://github.com/yash-srivastava19/gym_tunes) : GymTunes is a simple AI agent that schedules a random playlist into your GCalendar based on your vibe. 
-- [**AI GF**](https://github.com/yash-srivastava19/ai_gf) : A small weekend project that through which you can create a virtual girlfriend(not made for imitation, but for learning)
 - [**Synapse**](https://github.com/yash-srivastava19/Synapse) : Synapse is a Hacker News style forum platform for communities.
 - [**grove**](https://github.com/yash-srivastava19/grove) : Terminal knowledge garden - Obsidian-style note-taking for the CLI, built in Go with Bubble Tea. Features wiki-links `[[]]`, vault-wide AI search, note templates, and a full TUI with vim keybindings.
 - [**pairy**](https://github.com/yash-srivastava19/pairy) : Neovim AI pair programmer. Uses Gemini directly inside Neovim for code completion, explanation, and refactoring - no API proxy, no bloat.

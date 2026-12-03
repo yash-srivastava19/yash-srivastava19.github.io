@@ -13,6 +13,11 @@ I'm an engineer in Bengaluru, and I've been fascinated by computers for as long 
 
 By day I work on cross-border payments at Glomopay: cards, ledgers, checkout. In my own time I work on program search with LLMs and on mechanistic interpretability. Lately that's [Cadence](/blog/evolving_problems_cadence), which evolves programs for hard optimisation problems and got within 0.154% of AlphaEvolve's result on circle packing.
 
+<a class="snake" href="https://github.com/yash-srivastava19" aria-label="My GitHub contributions">
+<img class="snake-light" src="/assets/img/snake.svg" alt="My GitHub contribution graph, with a snake eating through it" loading="lazy" onerror="this.parentNode.hidden=true">
+<img class="snake-dark" src="/assets/img/snake-dark.svg" alt="" loading="lazy" onerror="this.hidden=true">
+</a>
+
 </div>
 <div class="home-more" markdown="1">
 

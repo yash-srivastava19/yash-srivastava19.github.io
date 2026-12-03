@@ -38,6 +38,35 @@
   margin: 1.25rem 0 0.5rem;
 }
 
+/* Contribution snake, drawn daily by .github/workflows/snake.yml. Light and
+   dark files; the site's own mode switch picks one. Hidden if not built yet. */
+.home .snake {
+  display: block;
+  margin: 1.5rem 0 0.5rem;
+}
+
+#content-container .home .snake img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  margin: 0;
+}
+
+.home .snake .snake-dark,
+html[data-mode="dark"] .home .snake .snake-light {
+  display: none;
+}
+
+html[data-mode="dark"] .home .snake .snake-dark {
+  display: block;
+}
+
+.home .snake[hidden],
+#content-container .home .snake img[hidden] {
+  display: none;
+}
+
 .home .links a {
   white-space: nowrap;
 }

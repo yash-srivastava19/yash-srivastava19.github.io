@@ -1,0 +1,32 @@
+name: Contribution snake
+
+# Draws the GitHub contribution graph as a snake eating its way through it,
+# for the home page. Light and dark versions, refreshed once a day.
+on:
+  schedule:
+    - cron: "30 0 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/snake.yml]
+
+permissions:
+  contents: write
+
+jobs:
+  snake:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: yash-srivastava19
+          outputs: |
+            assets/img/snake.svg
+            assets/img/snake-dark.svg?palette=github-dark
+
+      - uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "chore: update contribution snake"
+          file_pattern: "assets/img/snake.svg assets/img/snake-dark.svg"
