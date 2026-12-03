@@ -1,4 +1,5 @@
 ---
+date: 2026-02-25
 title: "I built Git from scratch. Here's what I learned."
 description: "I built Git from scratch to really understand it. What building Verizon, a Git clone, taught me about objects, refs, and HEAD."
 ---

@@ -1,4 +1,5 @@
 ---
+date: 2025-01-28
 title: "SDPA Optimization Case Study - Worklog"
 description: "A worklog optimizing scaled dot-product attention (SDPA) in PyTorch with torch.compile and benchmarks, written to learn PyTorch internals."
 ---

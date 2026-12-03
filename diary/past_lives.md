@@ -1,3 +1,9 @@
+---
+title: "Past Lives"
+description: "“In another universe, I would’ve loved doing laundry and taxes with you”. This seemingly simple dialogue is heavy. The lives we live are catastrophically…"
+date: 2024-03-08
+---
+
 **Note:** I wrote this on 08/03/2024 after thinking about the movie Past Lives.
 
 ### Past Lives

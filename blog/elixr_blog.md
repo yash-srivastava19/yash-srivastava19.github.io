@@ -1,4 +1,5 @@
 ---
+date: 2026-02-26
 title: "Elixr: What if PyTorch Used Complex Numbers?"
 description: "Elixr is a micrograd-style autograd engine over complex numbers. What changes about backprop when values are complex, and what I learned building it."
 ---

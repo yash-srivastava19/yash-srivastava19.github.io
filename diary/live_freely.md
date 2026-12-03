@@ -1,3 +1,9 @@
+---
+title: "The Cost of Living Life Freely"
+description: "I've lived most of my life some or the other dilemma. Questions like \"What if I lose X if I chase Y\" are really anxiety inducing for me. I've lived…"
+date: 2024-09-03
+---
+
 **Note:** 03/09/2024
 
 ### The Cost of Living Life Freely

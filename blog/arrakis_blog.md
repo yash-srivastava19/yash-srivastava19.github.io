@@ -5,7 +5,7 @@ description: "Arrakis is an open-source toolkit to run, track, and visualize mec
 
 Note: Arrakis is a work which is really personal and pivotal for me. I worked on it solo during my free time while simultaneously working a co-op and uni. Buildspace was really pivotal in providing the push.
 
-## Arrakis - A toolkit to conduct, track and visualize mechanistic interpretability experiments.
+# Arrakis - A toolkit to conduct, track and visualize mechanistic interpretability experiments.
 
 - **Project Name :** Arrakis.
 - **Project Description :** Arrakis is a library to conduct, track and visualize mechanistic interpretability experiments.

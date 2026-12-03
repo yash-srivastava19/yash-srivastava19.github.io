@@ -1,3 +1,9 @@
+---
+title: "Will"
+description: "One of the key areas I worked on is understanding the importance of will. I've always been an ambitious person, and have often taken up goals which have…"
+date: 2024-10-11
+---
+
 **Note:** I wrote this on 11/10/2024 while I was on my routine evening walk.
 
 ### Will [Date - 11-10-2024]

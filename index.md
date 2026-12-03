@@ -1,7 +1,7 @@
 ---
 layout: home
 title: Yashovardhan Srivastava
-description: "Yash is an engineer in Bengaluru who builds things to find out how they work: LLM program search, mechanistic interpretability and developer tools. Open to research and evals engineering roles."
+description: "Yash Srivastava, an engineer in Bengaluru working on LLM program search, mechanistic interpretability and developer tools. Open to research and evals roles."
 person_schema: true
 ---
 <div class="home" markdown="1">

@@ -4,7 +4,6 @@ title: Scratchpad
 description: "What Yash is working on now, the problems he wants to work on, and ideas he has parked."
 ---
 
-# Scratchpad
 
 What I'm working on, and why. If you want to work on any of it together, or have ideas worth looking into, [write to me](mailto:ysrivastava82@gmail.com).
 

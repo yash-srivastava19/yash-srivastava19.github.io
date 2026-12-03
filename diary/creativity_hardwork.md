@@ -1,3 +1,9 @@
+---
+title: "Creativity and Hardwork"
+description: "With time, my relationship with curiosity changed, and I got the idea that I can stand out more if I worked hard too. I had the inspiration from my…"
+date: 2025-01-12
+---
+
 **Note:** I wrote this on 12/01/2025 ; The birthday of my roommate who has pushed me harder than anyone else to achieve my goals.
 
 ## Creativity and Hardwork

@@ -1,4 +1,5 @@
 ---
+date: 2026-02-25
 title: "What Happens When You Run BPE on Encrypted Text?"
 description: "What happens when you run byte pair encoding (BPE) on encrypted text? An experiment inspired by Karpathy's minBPE that became a PyPI package."
 ---

@@ -1,3 +1,9 @@
+---
+title: "Love On The Cusp Of Goodbyes"
+description: "There's something about goodbyes that just makes me feel hollow. Growing up, I never knew how to express (or receive) love, so I always had a bitter sweet…"
+date: 2024-11-09
+---
+
 **Note:** I wrote this blog on 09/11/2024 after pacing down a hallway after a LONG day of yearning.
 
 ### Love on the Cusp of Goodbyes

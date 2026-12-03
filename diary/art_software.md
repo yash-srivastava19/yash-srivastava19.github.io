@@ -1,3 +1,9 @@
+---
+title: "Building and Maintaining Software is a Work of Art"
+description: "Why programming feels like a race against time, and why building and maintaining software well is closer to art: the elimination of the unnecessary."
+date: 2025-11-09
+---
+
 Note: I wrote this blog on a warm sunday morning because I couldn't get this out of my head.
 
 ## Building and Maintaining Software is a Work of Art

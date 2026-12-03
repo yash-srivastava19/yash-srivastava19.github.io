@@ -29,6 +29,7 @@ defaults:
       path: ""
     values:
       image: /assets/img/social-card.png
+      author: Yashovardhan Srivastava
   - scope:
       path: blog
     values:

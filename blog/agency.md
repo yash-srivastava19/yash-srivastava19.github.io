@@ -5,7 +5,7 @@ description: "A short essay on high agency and work ethic: why ownership and obs
 
 Note: This is a small blurb of what I know about agency and work ethic, which I feel is true. This is more of a life lesson in my opinion.
 
-## On High Agency and Work Ethic
+# On High Agency and Work Ethic
 *Better beware of notions like genius and inspiration; they are a sort of magic wand and should be used sparingly by anybody who wants to see things clearly.* 
                                                                                                                                           José Ortega y Gasset
 

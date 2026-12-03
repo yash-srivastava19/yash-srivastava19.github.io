@@ -1,3 +1,9 @@
+---
+title: "The Life in Review Interview"
+description: "Life seems like a movie that feels like it is building up to something beautiful. There's always something to look forward to - and the best part about…"
+date: 2024-01-15
+---
+
 **Note:** I wrote this on 15/01/2024
 
 ### The Life in Review Interview

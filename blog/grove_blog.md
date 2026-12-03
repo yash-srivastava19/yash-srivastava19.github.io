@@ -1,4 +1,5 @@
 ---
+date: 2026-02-25
 title: "grove: I built Obsidian for the terminal"
 description: "grove is Obsidian for the terminal: a notes app that lives where you already work. Why I built it after a year of switching windows, and how it works."
 ---

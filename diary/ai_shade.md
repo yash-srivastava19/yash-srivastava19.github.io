@@ -1,3 +1,9 @@
+---
+title: "Will AI Ever Shade Their Child When They Are Sleeping?"
+description: "A lot has been said about the capabilities that AI can have in the near future, but can it do what we humans experience everyday?"
+date: 2023-09-17
+---
+
 **Note:** I wrote this on 17/09/2023 while travelling to uni on a train, and I noticed a family that was sitting beside me which sparked the idea.
 
 ### Will AI ever shade their child when they are sleeping ?

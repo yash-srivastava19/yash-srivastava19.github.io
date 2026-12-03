@@ -1,4 +1,5 @@
 ---
+date: 2025-08-30
 title: "(Non Technical) On the Ancient Sport of Hacking"
 description: "What programming actually is, and why taste matters: an essay on the ancient sport of hacking."
 ---

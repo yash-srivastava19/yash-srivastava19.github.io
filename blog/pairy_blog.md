@@ -1,4 +1,5 @@
 ---
+date: 2026-02-25
 title: "pairy: AI pair programming the way I like it"
 description: "pairy is a Neovim plugin for AI pair programming on the Gemini API: most of what Copilot does, for free, in code you can read."
 ---

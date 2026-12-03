@@ -3,7 +3,6 @@ title: Blogs
 description: "Yash's technical writing: experiments in LLM program search and interpretability, tools he built, notes from learning, and essays."
 ---
 
-## Blogs
 
 I write to learn: one topic at a time, breadth first, with room for rabbit holes. The personal writing lives in the [diary](/diary/).
 

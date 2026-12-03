@@ -1,4 +1,5 @@
 ---
+date: 2025-07-18
 title: "Cadence: Program Evolution via Large Language Models"
 description: "Cadence uses LLMs to evolve programs, generating, mutating, and scoring candidates to solve problems like the Traveling Salesman Problem. Design and results."
 ---

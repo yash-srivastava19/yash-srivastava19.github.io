@@ -3,7 +3,6 @@ title: Contact
 description: "How to reach Yash Srivastava: email is best, and he replies."
 ---
 
-## Contact
 
 **Email is best:** [ysrivastava82@gmail.com](mailto:ysrivastava82@gmail.com). I reply.
 

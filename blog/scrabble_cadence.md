@@ -1,4 +1,5 @@
 ---
+date: 2026-10-21
 title: "Towards Mastering Scrabble with Search and an Exact Endgame"
 description: "Building a Scrabble player from search and an exact endgame solver, and measuring where it wins and where it doesn't."
 ---
@@ -35,7 +36,7 @@ Two things are hidden from you all game: the other player's rack, and the order 
 
 The generally accepted strategy in Scrabble is to optimise your **leave**: the tiles you keep after you play. A good leave (a blank, an S, a balanced mix like E R S T) sets up your next turn, often a bingo. A bad one (Q with no U, three I's, all consonants) costs you points for several turns.
 
-<img src="../assets/img/scrabble/choice.gif" width="700">
+<img src="../assets/img/scrabble/choice.gif" width="700" alt="Replayed Scrabble position: greedy spends the blank for 31 while the leave bot plays WOP and keeps it, then bingos with TIPSTAFF">
 
 *A real position, replayed by my game solver. Greedy, the player that always takes the most points, spends the blank as an S for 31. The leave bot plays WOP for 23 and keeps the blank. Next turn it plays TIPSTAFF, all seven tiles, for 76.*
 
@@ -67,7 +68,7 @@ There are some general heuristics in the game, like: if you draw both blanks, yo
 
 So every match here is played as **duplicate games**: each bag of tiles is played twice, with the players swapping seats. Both get the same tiles in the same order, which counteracts the luck factor.
 
-<img src="../assets/img/scrabble/duplicate.png" width="700">
+<img src="../assets/img/scrabble/duplicate.png" width="700" alt="The same tile bag played from both seats, with the leave bot winning both games">
 
 *The same bag played from both seats. The leave bot wins both. If each side had won one, the bag would tell you nothing.*
 
@@ -115,13 +116,13 @@ The first three are my leave bot with different numbers, and the standard advice
 
 After that, every reply added more "knobs" with made-up constants: bonuses for keeping **ING** or **ER**, penalties per letter, a defence that tightens when ahead. The scores moved around inside the noise. I kept the best-looking one and called it champion_1. It had scored **67.5%** against greedy. On fresh bags it scored 61% (remember the luck factor), and against my twenty-number table it was level. That's the luck of picking the best of several, in its first appearance.
 
-<img src="../assets/img/scrabble/fresh.png" width="700">
+<img src="../assets/img/scrabble/fresh.png" width="700" alt="champion_1 win rates on unseen bags against greedy and against the leave bot, with and without its defence and endgame rule">
 
 *champion_1 on bags it had never seen. Against greedy it drops from 67.5% to 61%. Against my leave bot it's level, and taking out its triple-word defence or its endgame rule changes nothing you can see.*
 
 The new idea, the defence, made no difference either. Played against a copy of itself without the defence, on 400 games, it came out dead even. Here's a game where it was most active:
 
-<img src="../assets/img/scrabble/defence.gif" width="700">
+<img src="../assets/img/scrabble/defence.gif" width="700" alt="Replayed game where champion_1's triple-word defence changed its move five times">
 
 *Picked because the defence changed champion_1's move five times here, so it's not a typical game. Those five turns cost it 44 points. It still won, 468 to 374.*
 
@@ -139,7 +140,7 @@ Now the actual measurement part kicks in: what is a tile actually worth in real 
 >
 > A tile's worth is judged only by the points over the next two turns, and the games were played by my own bots. So these are good estimates for players like mine, not universal truths about Scrabble.
 
-<img src="../assets/img/scrabble/leaves.png" width="700">
+<img src="../assets/img/scrabble/leaves.png" width="700" alt="Measured value of each kept Scrabble tile from 5,000 games, next to two hand-guessed tables">
 
 *What a kept tile is worth, measured from 5,000 games, next to the two guessed tables.*
 
@@ -163,7 +164,7 @@ When I was thinking about how players play games at a world-class level, the thi
 >
 > In each imagined world the opponent replies with the fast rule, not its best possible move, and slow looks only one reply ahead. Twenty worlds per move is also a small sample, so two close moves can still swap places by luck.
 
-<img src="../assets/img/scrabble/slow.gif" width="700">
+<img src="../assets/img/scrabble/slow.gif" width="700" alt="Fast versus slow move choice across 20 simulated opponent replies, including a NONBASIC reply for 83">
 
 *Fast wants HAEN for 28, which puts a tile next to the bottom-left triple-word square. In one imagined world the opponent answers with NONBASIC along the bottom row for 83. Over all 20 worlds, HE for 27 comes out about 9 points better.*
 
@@ -171,7 +172,7 @@ Slow beat fast in 58% of 200 games, by 17 points a game. It was the first clear 
 
 I also tried thinking a level up: choose a plan for the next few turns (open the board, close it, dump tiles) by imagining 12 futures under each plan. The planner played exactly like a player that switched plans at random. Twelve games can't tell close plans apart. A plan that truly wins half the time will win anywhere from 3 to 9 of 12 just by luck. The one plan that was clearly different, dumping tiles, was clearly worse. It won 44% against steady, the refitted quick rule below. Swapping plays no tiles, so it never swapped: in 40 games, not once, at 22 turns where steady would have.
 
-<img src="../assets/img/scrabble/dice.gif" width="700">
+<img src="../assets/img/scrabble/dice.gif" width="700" alt="The planner asked the same decision repeatedly with 12 and then 300 imagined games per plan">
 
 *One real decision by the planner, asked again eight times with 12 new imagined games per plan, then once with 300. With 12 its answer keeps changing; even with 300, three of the four plans can't be told apart.*
 
@@ -210,13 +211,13 @@ So I replaced the rule with a small neural network that reads the board as a pic
 
 One thing it learned is humbling. After a move, what happens in the rest of the game swings by about 63 points either way. The network's guesses explain about 3% of that. The rest is the tiles each player is about to draw.
 
-<img src="../assets/img/scrabble/luck.png" width="700">
+<img src="../assets/img/scrabble/luck.png" width="700" alt="Predicted versus actual rest-of-game score swing on 45,158 held-out positions">
 
 *45,158 positions the network never trained on. Grey is how the rest of the game actually went; teal is what the network predicted.*
 
 The fair test was against the old rule refitted on exactly the same games. The network won by about 7 points a game. Here's the kind of move the difference comes from:
 
-<img src="../assets/img/scrabble/disagree.gif" width="700">
+<img src="../assets/img/scrabble/disagree.gif" width="700" alt="Rack with Q and J: the old rule plays IN and the network plays QUINOID to dump the Q">
 
 *The rack has a Q and a J. The old rule plays IN for 15 and keeps IJOQU. The network plays QUINOID for 21, gets rid of the Q and keeps only the J.*
 
@@ -234,7 +235,7 @@ Up to here, my game solvers only played each other. That says which of my bots i
 
 My network won 53.3% of its first 1,000 games against HastyBot. That looked like the headline. But again, the luck factor came in. To be sure I'd really beaten HastyBot, I had set a rule beforehand: a win only counts if a rematch on 2,000 fresh bags agrees. The rematch said 49.3%, which is level.
 
-<img src="../assets/img/scrabble/hasty.gif" width="700">
+<img src="../assets/img/scrabble/hasty.gif" width="700" alt="Win rate against HastyBot in the first run, the pre-registered rematch and both combined">
 
 *The first run, the rematch decided before it, and the two together.*
 
@@ -260,7 +261,7 @@ This sounds amazing, but before building anything, I wanted to know whether it w
 
 The difference is what that one move costs. On average, steady gave away **about 9 points a game**, on a single move. In 11 of the 320 games, that one move turned a win into a loss.
 
-<img src="../assets/img/scrabble/reel_endgame.gif" width="700">
+<img src="../assets/img/scrabble/reel_endgame.gif" width="700" alt="Worst endgame of the steady player, which spends its blank on TEXT and loses by 14">
 
 *The worst one. Best play wins by 55. Steady spends its blank on TEXt for 48, and loses by 14. The opponent could already go out with COVERTLY, and none of steady's 12 favourite moves blocks it.*
 
@@ -272,7 +273,7 @@ I started from a player that's already level with HastyBot, and the simplest one
 
 Then I made a second version that's identical, except that once the bag is empty it hands over to Macondo's solver. On the same bags, the two make exactly the same moves until the bag runs out. Everything before that point is shared, so any difference in the final score comes from the endgame and nothing else. That makes it the cleanest comparison in this post:
 
-<img src="../assets/img/scrabble/solved.png" width="700">
+<img src="../assets/img/scrabble/solved.png" width="700" alt="500 games with and without the exact endgame solver, showing a 7 point per game gain">
 
 *The same 500 games with and without the exact endgame. Half came out the same. Over all 500, solving the endgame gained 7 points a game.*
 
@@ -280,7 +281,7 @@ The solver gained about 7 points a game against HastyBot. In 15 games a loss bec
 
 Then the rematch rule again: guess written down first (54 to 56%), 1,000 fresh games, run once. It won **54.7%**, by 9 points a game, with each move taking under half a second. That's the first win in this post that held up.
 
-<img src="../assets/img/scrabble/ladder.png" width="700">
+<img src="../assets/img/scrabble/ladder.png" width="700" alt="Every result against HastyBot so far, with only the last row decided in advance">
 
 *Everything against HastyBot so far. Only the last row was decided in advance and run once. My own simulation (red) made the copy worse.*
 
@@ -288,7 +289,7 @@ To be clear about where it came from: HastyBot's own leave table plus a perfect 
 
 I also tried what strong engines do in the middle game: simulation, like slow, with my own code. It made the player worse, by 15 points a game.
 
-<img src="../assets/img/scrabble/noise.png" width="700">
+<img src="../assets/img/scrabble/noise.png" width="700" alt="Number of simulated futures needed to separate the top two moves across 200 positions">
 
 *For each of 200 positions, how many imagined futures it takes to tell the top two moves apart.*
 
@@ -319,7 +320,7 @@ To find where the losses came from, I took 200 of those games and re-scored ever
 >
 > It looks three turns ahead instead of two, considers its own top 20 moves plus my player's, and takes 15 seconds a move. It's a better judge, not a perfect one: it still has to deal random racks for the opponent.
 
-<img src="../assets/img/scrabble/reel_d1.gif" width="700">
+<img src="../assets/img/scrabble/reel_d1.gif" width="700" alt="Replayed moves from the match compared with a stronger simulation's pick">
 
 *Replayed from the match and checked against the final score. klve is my player; the red outline is the stronger simulation's pick.*
 
@@ -327,7 +328,7 @@ My player is 59 ahead with 15 tiles in the bag. It plays AY for 18 and goes 77 u
 
 The fix was to stop pretending my player didn't need simulation, and borrow the opponent's: Macondo's simulator for the middle game, with no more thinking time per move than the opponent gets: 7.6 seconds each, on average. Guess written down first, about 51%. Over 1,000 fresh games it won **50.5%**. Level. That's what you'd expect when two players use the same method with the same endgame.
 
-<img src="../assets/img/scrabble/running.png" width="700">
+<img src="../assets/img/scrabble/running.png" width="700" alt="Running win rate of the 1,000 game rematch, finishing at 50.5%">
 
 *The 1,000-game rematch as it came in, every 100 games. It started below 50%, sat just above for most of the run, and finished at 50.5%.*
 
@@ -345,7 +346,7 @@ Last, the third way. Before building a rack reader, I measured the most it could
 
 Replaying thousands of games for this post turned up some moves worth a look, from bots on both sides of the board.
 
-<img src="../assets/img/scrabble/reel_moves.gif" width="700">
+<img src="../assets/img/scrabble/reel_moves.gif" width="700" alt="Notable replayed moves: the biggest single move, two ten-letter words and two tiles for 59">
 
 *Each replayed from its match and checked against the recorded result: the biggest single move, two ten-letter words, and two tiles for 59. The names are bots from the sections above; turnover is the tile-dumping plan.*
 

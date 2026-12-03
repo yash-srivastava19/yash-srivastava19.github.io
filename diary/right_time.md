@@ -1,3 +1,9 @@
+---
+title: "The Right Time"
+description: "For as long as I can remember, I've always felt left behind in my life. When I was in school, I thought everyone else had their shit sorted out, and in…"
+date: 2024-09-21
+---
+
 **Note:** I wrote this on 21/09/2024 on a random walk and life retrospect session.
 
 ### The Right Time

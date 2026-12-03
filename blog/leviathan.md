@@ -5,7 +5,7 @@ description: "Leviathan replaces the Transformer's attention scores with a corre
 
 Note: Leviathan is my take to make a drop in replacement of  Attention models with similar performance. This whole idea occurred to me while I was reading from a lot of domains and doing a ton of math.
 
-## Leviathan - Let's modify and improve the Transformer model(from scratch).
+# Leviathan - Let's modify and improve the Transformer model(from scratch).
 Transformers have been the go-to architecture for modern deep learning stack from the moment they were introduced. They are quite powerful, and many successful architectures have been made from them which have been SOTA in their respective domain.
 
 Tackling on changing the architecture of Transformers is a easy problem, and resources such as “[Illustrated Transformers](https://jalammar.github.io/illustrated-transformer/)” have helped a lot deeply understand the intricacies of it. It is one thing to read the paper and do the math, and another to debug like a child. Fortunately, this was a problem that I’ve been thinking a lot about in the past, the implementation was a different beast. All that was left was running some experiments and comparing it to the transformer baseline.

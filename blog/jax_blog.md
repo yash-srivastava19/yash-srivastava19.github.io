@@ -1,11 +1,12 @@
 ---
+date: 2023-09-05
 title: "JAX - Why is everyone excited about this framework?"
 description: "What makes JAX different from PyTorch and TensorFlow: a from-scratch walkthrough of JAX's core ideas, simpler than the official Autodidax tutorial."
 ---
 
 Note: This blog is inspired my the Autodiadax blog of JAX - where they implement JAX core from scratch. I found it very confusing, so I made my own thing. Hope I was able to do it justice 
 
-## JAX - Why is Everyone So Excited About This Framework
+# JAX - Why is Everyone So Excited About This Framework
 
 ## Introduction
 The field of AI is going through an exponential surge, with new findings springing at an unprecedented rate. Accounting for Moore's law for data, a need for a highly performant framework to do ML is the an absolute necessity, as ultimately, unlocking the machine FLOPS is probably the main goal of any framework. There have been a lot of frameworks such as Tensorflow, PyTorch, and recently JAX that have tried to unlock these machine FLOPS, and for the purpose of this blog, we'll focus on JAX. There are a lot of this that make JAX unique, so let us jump right into it.

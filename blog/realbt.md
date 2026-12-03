@@ -1,4 +1,5 @@
 ---
+date: 2025-04-29
 title: "REALBT - A Simple Backtesting Engine in Pure Python"
 description: "REALBT is a simple backtesting engine for trading strategies, written in pure Python. How it works and what I'd improve."
 ---

@@ -1,5 +1,6 @@
 ---
-title: "(Non-Technical) On my experience with hiring and making your career identity"
+date: 2025-03-16
+title: "On my experience with hiring and making your career identity"
 description: "Lessons from job hunting as a new graduate: why your career identity shouldn't become your whole identity, and how to find work where you thrive."
 ---
 

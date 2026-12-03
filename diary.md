@@ -1,9 +1,9 @@
 ---
 title: Diary
 permalink: /diary/
+description: "Yash's personal writing on life, love, growth and the lessons in between, written in moments of sadness, happiness and yearning."
 ---
 
-## Diary
 
 **Note:** I love writing about life and the lessons it has given me. It helps me clear my mind, and sometimes gives me avenues on how to deal with tough life situations. Some are written in moments of sadness, some in happiness, and some in yearning.
 

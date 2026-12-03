@@ -1,11 +1,12 @@
 ---
+date: 2024-04-06
 title: "Design for Generality"
 description: "Design is complicated, not complex: a short essay on reducing moving parts without losing generality, with Transformers as the example."
 ---
 
 Note: This is a life lesson which in someway or other you'll learn. I'm pretty sure.
 
-## Design for Generality - Dated(06/04/2024)
+# Design for Generality - Dated(06/04/2024)
 Designing is a complicated process, not a complex process. What I mean particularly is that the latter is analogous to difficult, while the former means it just has a lot of moving parts. The basic task of designer is to reduce the entropy of moving parts and make sense of it, without losing much generality. There are many examples you can think of, I would like to go with Transformers.
 
 ### Learning design principles with Transformers

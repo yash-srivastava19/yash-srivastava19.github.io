@@ -1,4 +1,5 @@
 ---
+date: 2026-02-26
 title: "Safe SQL: A Seatbelt for Your Database"
 description: "Safe SQL catches dangerous queries, like an UPDATE without a WHERE clause, before they reach your database. A Python package and CLI."
 ---

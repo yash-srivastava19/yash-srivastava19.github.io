@@ -1,3 +1,9 @@
+---
+title: "Childhood Conversations"
+description: "A lot of time has passed since I’ve sat down and enjoyed the warm sunny breeze in winter afternoons, and even longer since I’ve watched a show or eaten…"
+date: 2024-02-18
+---
+
 **Note:** I wrote this on 18/02/2024
 
 ### Childhood Conversations

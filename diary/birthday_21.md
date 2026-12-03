@@ -1,3 +1,9 @@
+---
+title: "Letter to Myself on my 21st Birthday"
+description: "Life has been a big roller coaster for me. Although on the surface it doesn’t seem like much, a fair share of my “life lessons” seem very obvious. So, on…"
+date: 2023-11-19
+---
+
 **Note:** I wrote this on my 21 birthday - 19/11/2023
 
 ### Letter to Myself on my 21 Birthday [Date - 19-11-2023]

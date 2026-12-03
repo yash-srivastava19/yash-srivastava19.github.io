@@ -1,3 +1,9 @@
+---
+title: "Love Is An Act Of Giving Even When You Are Starved"
+description: "I guess there is a lot of work already being done romanticizing the beautiful aspects of love, for love is both in the boats of pain and pleasure."
+date: 2024-05-09
+---
+
 **Note:** I wrote this on 09/05/2024
 
 ### Love is an act of giving even when you are starved

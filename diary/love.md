@@ -1,3 +1,9 @@
+---
+title: "Love"
+description: "I've been told I have a very nihilistic take on love. All of my opinions have been dismissed as something who has never experienced love would say. I…"
+date: 2026-02-13
+---
+
 Note: I wrote this on the eve of Valentine's day with a subtle glitter in my eyes about the prospect of love.
 
 ## Love

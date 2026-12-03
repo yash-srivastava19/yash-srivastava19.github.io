@@ -1,3 +1,9 @@
+---
+title: "Growth is the Only Constant of Life"
+description: "Stay with me on this one. Life is not the same for everyone, and that's a very good thing. We all come from different backgrounds and we try to optimize…"
+date: 2025-01-01
+---
+
 **Note:** I wrote this on a 01/01/2025 as a reminder on what I need to do more.
 
 ### Growth is the Only Constant of Life

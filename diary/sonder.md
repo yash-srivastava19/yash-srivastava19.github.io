@@ -1,3 +1,9 @@
+---
+title: "Sonder"
+description: "I'm a liar when I say everything is going good, because my definition of good has slowly being levelled down from some time. I don't talk about these…"
+date: 2026-07-19
+---
+
 **Note:** I wrote this on 19/07/2026 after being tired from life.
 
 I'm a liar when I say everything is going good, because my definition of good has slowly being levelled down from some time. I don't talk about these things and that both keeps me sane but at the same time eats me alive. I have 1000 other problems that I'm trying to deal on my own and barely making it through. I've been on survival mode for long enough to know that this is not the right way to live.

@@ -1,5 +1,6 @@
 ---
-title: "(Non-Technical) I'm a Tool Guy"
+date: 2025-06-29
+title: "I'm a Tool Guy"
 description: "On language and tools as what made us human, and why I call myself a tool guy."
 ---
 

@@ -1,4 +1,5 @@
 ---
+date: 2026-02-25
 title: "Using MCTS to Navigate Sparse Autoencoder Feature Space"
 description: "Deeprobe uses Monte Carlo Tree Search to explore sparse autoencoder feature space instead of a game board. What it found and how it works."
 ---

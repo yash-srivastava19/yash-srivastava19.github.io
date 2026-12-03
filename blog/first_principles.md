@@ -1,5 +1,6 @@
 ---
-title: "(Non-Technical) The Art of Ignoring What Everyone Else Assumes"
+date: 2026-05-18
+title: "The Art of Ignoring What Everyone Else Assumes"
 description: "On first-principles thinking: a practical structure for questioning what everyone else assumes, so you save your brain power for decisions that matter."
 ---
 

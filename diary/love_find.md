@@ -1,3 +1,9 @@
+---
+title: "What if love never finds us?"
+description: "No, like seriously - what if love never finds you? It’s a stupid question to ask, but a difficult one to answer. Love is messy, it’s awful, but still we…"
+date: 2024-04-01
+---
+
 **Note:** I wrote this on 01/04/2024 during a lonely phase.
 
 ### What if love never finds us?

@@ -1,3 +1,9 @@
+---
+title: "Destiny or Luck?"
+description: "I read somewhere that we keep changing every three years or so. Our goals change, our priorities change, and our relationships change. Life would've been…"
+date: 2025-02-14
+---
+
 **Note:** I wrote this on 14/02/2025 as an attempt to survive the lonely night of Valentine's day.
 
 ### Destiny or Luck?

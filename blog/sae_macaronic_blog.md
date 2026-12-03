@@ -1,4 +1,5 @@
 ---
+date: 2026-02-25
 title: "Do LLMs Have a Secret Interlingua? Testing GPT-2's Hinglish Comprehension with Sparse Autoencoders"
 description: "Does GPT-2 understand Hinglish? Using sparse autoencoders to test whether a language model shares features across Hindi and English words."
 ---
