@@ -2,8 +2,9 @@
 layout: default
 ---
 {%- comment -%}
-The theme's page layout prints page.title as an h1. Posts already open with
-their own heading, so this layout leaves it out; the title still feeds <title>,
+The theme's page layout prints page.title as an h1. Most posts already open
+with their own heading, so this layout adds the title only when a page has
+no h1 (diary entries and a few older posts); the title still feeds <title>,
 link previews and search results through {% raw %}{% seo %}{% endraw %}.
 
 Images load lazily: a post's first screen is text, and the charts and GIFs
@@ -36,6 +37,9 @@ share links. Below 75em it is hidden and the post reads as a single column.
   </aside>
   <article>
     <div id="content" class="pt-4">
+      {%- unless content contains '<h1' %}
+      <h1>{{ page.title | escape }}</h1>
+      {%- endunless %}
       {{ content | replace: '<img ', '<img loading="lazy" decoding="async" ' }}
     </div>
   </article>
