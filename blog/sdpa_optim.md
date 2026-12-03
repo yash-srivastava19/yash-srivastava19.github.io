@@ -312,7 +312,7 @@ import torch.nn as nn
 import torch.nn.functional as F
 
 class CachedSDPA(nn.Module):
-    ## Add from the pervious section. Cropped for readability.
+    ## Add from the previous section. Cropped for readability.
     pass
 
 # Now, these functions on their own won't make too much sense. Changing hyperparams, and similar things will actually be nice.
@@ -325,7 +325,7 @@ def test_cached_sdpa_benchmark():
 seq_lengths = [4, 8, 10, 12] 
 hidden_dims = [16, 32, 64, 128]
 
-# We are running into CUDA out of memory erros frequently, so stay in the required zone. These are the limits to which we can push.
+# We are running into CUDA out of memory errors frequently, so stay in the required zone. These are the limits to which we can push.
 
 print("*********************** Cached SDPA Tests *************************")
 

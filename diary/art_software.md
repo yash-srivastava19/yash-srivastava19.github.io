@@ -2,7 +2,7 @@ Note: I wrote this blog on a warm sunday morning because I couldn't get this out
 
 ## Building and Maintaining Software is a Work of Art
 
-## One more cup of coffee wont hurt right?
+## One more cup of coffee won't hurt right?
 Either you are working on a personal project with no deadlines, or working for an organization that demands continuous delivery from you, programming feels like a race against time. The life of a software developer is seldom free - there are always new things coming up, and keeping up to date while building is hard.
 
 There is a general consensus among the industry that developers are often burnt out and always on the lookout for "one more cup of coffee". There used to be a time when developers built complex software in days, but now building even the simplest of application requires huge unrelated cognitive overload. Why is that?

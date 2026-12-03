@@ -690,7 +690,7 @@ not_mapped = NotMapped()
 # Wrapper class. Apart from BatchAxis, all are mapped. 
 BatchAxis = Union[NotMapped, int] 
 
-# Tracer to accomadate batching of data.
+# Tracer to accommodate batching of data.
 class BatchTracer(Tracer):
     def __init__(self, trace, val, batch_dim):
         self._trace = trace
@@ -1134,7 +1134,7 @@ def make_jaxpr_v1(f, *avals_in):
     return jaxpr, consts, out_tree()
   
 
-# There is a limitations tho. This version can't stage out all the primitve opeations performed by the Python Callable.
+# There is a limitation tho. This version can't stage out all the primitive operations performed by the Python Callable.
 
 @contextmanager
 def new_dynamic(main):
@@ -1368,7 +1368,7 @@ Here's an diagram summarizing key points of linearize and VJP in JAX. Let us imp
 ![Pasted image 20241017142629](https://github.com/user-attachments/assets/e14db39e-7f73-4147-832b-0e3d388f5540)
 
 #### Implementing `linearize` JaxPr
-Linearize computes the linear approximation of a function, and it operates in the tangent space. Therefore, we want to stage out the linear part of JVP computation to build a JaxPr from a JVP. To do this, we need to perform partial evaluation - to evaluate all the primal values as a tarce, but stage the tangent computations into a Jaxpr. Unlike the previous `make_jaxpr` functions, this approach stages out only those primitive binds with a dependence on tangent inputs.
+Linearize computes the linear approximation of a function, and it operates in the tangent space. Therefore, we want to stage out the linear part of JVP computation to build a JaxPr from a JVP. To do this, we need to perform partial evaluation - to evaluate all the primal values as a trace, but stage the tangent computations into a Jaxpr. Unlike the previous `make_jaxpr` functions, this approach stages out only those primitive binds with a dependence on tangent inputs.
 
 ```python
 def split_half(lst: list[Any]) -> tuple[list[Any], list[Any]]:
