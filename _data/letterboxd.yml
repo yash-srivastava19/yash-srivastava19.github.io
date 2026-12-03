@@ -1,5 +1,14 @@
-last_updated: '2026-12-02T06:36:26'
+last_updated: '2026-12-03T11:01:18'
 films:
+- title: Gully Boy
+  year: '2019'
+  rating_numeric: 3.0
+  rating_stars: ★★★
+  watched_date: '2026-12-02'
+  rewatch: false
+  poster: https://a.ltrbxd.com/resized/film-poster/4/2/2/0/5/5/422055-gully-boy-0-600-0-900-crop.jpg?v=6079e737b0
+  review: ganeemat hai tu hai yaha, jeene me aaye maza
+  link: https://letterboxd.com/yash_sri19/film/gully-boy/
 - title: The Altruists
   year: '2026'
   rating_numeric: 4.0
