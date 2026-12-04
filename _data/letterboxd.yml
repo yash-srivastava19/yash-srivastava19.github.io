@@ -1,5 +1,15 @@
-last_updated: '2026-12-03T11:01:18'
+last_updated: '2026-12-04T17:45:51'
 films:
+- title: Bang Bang!
+  year: '2014'
+  rating_numeric: 2.0
+  rating_stars: ★★
+  watched_date: '2026-12-03'
+  rewatch: false
+  poster: https://a.ltrbxd.com/resized/film-poster/2/0/8/9/0/6/208906-bang-bang--0-600-0-900-crop.jpg?v=4a7edfc8d8
+  review: I never understood why villians like to explain the entire plot and not
+    kill the protagonist...
+  link: https://letterboxd.com/yash_sri19/film/bang-bang-2014-1/
 - title: Gully Boy
   year: '2019'
   rating_numeric: 3.0
