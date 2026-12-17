@@ -1,5 +1,14 @@
-last_updated: '2026-12-16T19:19:29'
+last_updated: '2026-12-17T15:39:11'
 films:
+- title: Desperado
+  year: '1995'
+  rating_numeric: 2.0
+  rating_stars: ★★
+  watched_date: '2026-12-17'
+  rewatch: false
+  poster: https://a.ltrbxd.com/resized/film-poster/4/7/8/9/7/47897-desperado-0-600-0-900-crop.jpg?v=424837bde6
+  review: Too corny but after bhandi it's the best
+  link: https://letterboxd.com/yash_sri19/film/desperado/
 - title: Bang Bang!
   year: '2014'
   rating_numeric: 2.0
