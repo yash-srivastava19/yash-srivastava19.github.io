@@ -1,5 +1,14 @@
-last_updated: '2026-12-17T15:39:11'
+last_updated: '2026-12-18T15:38:05'
 films:
+- title: 'Avengers: Doomsday'
+  year: '2026'
+  rating_numeric: 1.5
+  rating_stars: ★½
+  watched_date: '2026-12-17'
+  rewatch: false
+  poster: https://a.ltrbxd.com/resized/film-poster/9/0/3/8/8/9/903889-avengers-doomsday-0-600-0-900-crop.jpg?v=200498b411
+  review: that's why you gotta stay single
+  link: https://letterboxd.com/yash_sri19/film/avengers-doomsday/
 - title: Desperado
   year: '1995'
   rating_numeric: 2.0
