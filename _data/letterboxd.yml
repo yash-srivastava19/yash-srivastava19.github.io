@@ -1,5 +1,14 @@
-last_updated: '2026-12-21T18:41:11'
+last_updated: '2026-12-22T16:30:56'
 films:
+- title: Tu Meri Main Tera Main Tera Tu Meri
+  year: '2025'
+  rating_numeric: 0.5
+  rating_stars: ½
+  watched_date: '2026-12-22'
+  rewatch: false
+  poster: https://a.ltrbxd.com/resized/film-poster/1/2/9/0/2/7/5/1290275-tu-meri-main-tera-main-tera-tu-meri-0-600-0-900-crop.jpg?v=bb4359274f
+  review: sometimes I need to brainrot to balance things out
+  link: https://letterboxd.com/yash_sri19/film/tu-meri-main-tera-main-tera-tu-meri/
 - title: 'Avengers: Doomsday'
   year: '2026'
   rating_numeric: 1.5
