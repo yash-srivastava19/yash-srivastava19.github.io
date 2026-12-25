@@ -1,5 +1,14 @@
-last_updated: '2026-12-24T16:11:04'
+last_updated: '2026-12-25T16:17:43'
 films:
+- title: Adhure Hum Adhure Tum
+  year: '2026'
+  rating_numeric: 3.0
+  rating_stars: ★★★
+  watched_date: '2026-12-24'
+  rewatch: false
+  poster: https://a.ltrbxd.com/resized/film-poster/1/2/8/0/0/4/3/1280043-adhure-hum-adhure-tum-0-600-0-900-crop.jpg?v=06df9c9e27
+  review: refreshing tbh
+  link: https://letterboxd.com/yash_sri19/film/adhure-hum-adhure-tum/
 - title: Tu Meri Main Tera Main Tera Tu Meri
   year: '2025'
   rating_numeric: 0.5
